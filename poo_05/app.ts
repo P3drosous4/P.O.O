@@ -1,6 +1,6 @@
 import prompt from "prompt-sync"
 
-import { Banco, Conta, Clientes } from "./banco";
+import { Banco, Conta, Clientes } from "./banco.js";
 
 const input = prompt()
 
@@ -36,25 +36,25 @@ class App {
 
 
                 switch (opcao){
-                    case "01": this.inserirConta()
-                    case "02": this.ConsultarConta()
-                    case "03": this.sacarConta()
-                    case "04": this.DepositarConta()
-                    case "05": this.ExcluirConta()
-                    case "06": this.TransferirConta()
-                    case "07": this.TotalizarConta()
-                    case "08": this.AtualizarConta()
-                    case "09": this.OrdemBancaria()
-                    case "10": this.MudarTitular()
-                    case "11": this.ContasSem()
+                    case "01": this.inserirConta(); break
+                    case "02": this.ConsultarConta(); break
+                    case "03": this.sacarConta(); break
+                    case "04": this.DepositarConta(); break
+                    case "05": this.ExcluirConta(); break
+                    case "06": this.TransferirConta(); break
+                    case "07": this.TotalizarConta(); break
+                    case "08": this.AtualizarConta(); break
+                    case "09": this.OrdemBancaria(); break
+                    case "10": this.MudarTitular(); break
+                    case "11": this.ContasSem(); break
 
 
-                    case "20": this.InserirCliente()
-                    case "21": this.ConsultarCliente()
-                    case "22": this.AssociarCliente()
-                    case "23": this.ExcluirCliente()
-                    case "24": this.ListarContasClientes()
-                    case "25": this.TotalizarSaldoCliente()
+                    case "20": this.InserirCliente(); break
+                    case "21": this.ConsultarCliente(); break
+                    case "22": this.AssociarCliente(); break
+                    case "23": this.ExcluirCliente(); break
+                    case "24": this.ListarContasClientes(); break
+                    case "25": this.TotalizarSaldoCliente(); break
 
 
                     case "0": break
