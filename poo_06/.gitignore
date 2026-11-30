@@ -1,0 +1,10 @@
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+build/
+node_modules/
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
