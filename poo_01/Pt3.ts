@@ -36,7 +36,7 @@ class Circulo{
     }
 
     CalcularAreaCirculo(){
-        return 2 * this.pi * this.raio * this.raio;
+        return  (this.pi **2) * this.raio;
     }
 
 

@@ -2,3 +2,6 @@
 !*.ts
 !*/
 !*.pdf
+*.json
+/dist
+/node_modules
